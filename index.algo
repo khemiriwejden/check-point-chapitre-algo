@@ -1,0 +1,22 @@
+ALGORITHM check point 1
+VAR
+   c:str 
+   i,j,k:int
+BEGIN
+i:=0
+j:=0
+k:=0
+   REPEAT
+   read (c)
+   i:=i+1
+   IF (c=" ") THEN
+    j:=j+1
+   END_IF
+   IF (c in aeyuioAEYUIO) THEN
+    K:=K+1
+   END_IF
+   UNTIL (c=("."))
+   Write ("nbr c",i)
+   Write ("nbr word",j+1)
+   Write (" nbr voyels",k+1)
+END
